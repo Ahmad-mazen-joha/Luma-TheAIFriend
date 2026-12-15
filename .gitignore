@@ -30,6 +30,9 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
+# reassembled from model.onnx.part* by scripts/assemble-model.mjs
+/public/models/tinyvoca/model.onnx
+
 # local tool caches
 /.npm-cache/
 /.tools/

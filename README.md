@@ -115,7 +115,7 @@ flowchart TD
 
 ## TinyVoca Arabic voice
 
-The model is `oddadmix/tiny-voca-arabic` (Apache-2.0), stored locally in `public/models/tinyvoca/` (`model.onnx`, `model.json`, `config.json`).
+The model is `oddadmix/tiny-voca-arabic` (Apache-2.0), stored locally in `public/models/tinyvoca/` (`model.onnx`, `model.json`, `config.json`). In git, `model.onnx` is committed as `model.onnx.part0..3` and reassembled automatically by `scripts/assemble-model.mjs` during `npm install` (postinstall) and `npm run build` (prebuild).
 
 - `src/lib/tts.ts` → `src/lib/tinyvoca/client.ts` → `tinyvoca.worker.ts` (one long-lived ONNX session).
 - The worker runs the Arabic front end (`arabicFrontend.ts` + `numbers.ts`) → `tokens`/`stress` tensors → `onnxruntime-web` CPU wasm at **speed 1.1**.

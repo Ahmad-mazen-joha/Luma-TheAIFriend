@@ -4,6 +4,8 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
+    "postinstall": "node scripts/assemble-model.mjs",
+    "prebuild": "node scripts/assemble-model.mjs",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
