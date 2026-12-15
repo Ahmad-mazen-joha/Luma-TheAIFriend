@@ -1,0 +1,35 @@
+{
+  "name": "luma-ai-robot-companion",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "tsc --noEmit",
+    "test": "node --import tsx --test src/app/api/observe/route.test.ts src/lib/transcribe.test.ts src/lib/facePhysics.test.ts src/lib/visionMath.test.ts src/lib/tinyvoca/arabicFrontend.test.ts",
+    "validate:tts": "node --import tsx scripts/validate-tinyvoca.mjs",
+    "clean": "rm -rf .next"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^1.4.0",
+    "groq-sdk": "^1.6.0",
+    "lucide-react": "^0.546.0",
+    "next": "^15.5.29",
+    "onnxruntime-web": "^1.31.1",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "undici": "^8.14.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.0"
+  }
+}
